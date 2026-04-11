@@ -1,17 +1,32 @@
 /* General page styling */
+html{
+    background-color: black;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-image:
+        url("img/transparent-code.png"),
+        linear-gradient(darkslategray, teal, cornflowerblue );
+    background-repeat: no-repeat, no-repeat;
+    background-size: 2200px auto, cover;
+    background-position: center, center;
     margin: 0;
     padding: 0;
+    color: white;
+    min-height: 100vh;
 }
 
 /* Header section styling */
 header {
-    background: #333;
-    color: #fff;
-    padding: 10px 0;
+    background-image: url("img/webpage-hd.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 20px 0;
     text-align: center;
+    border-bottom: 3px solid black;
 }
 
 /* Styling for team logo image */
@@ -50,7 +65,9 @@ header nav button:hover {
 
 /* Card styling for individual team bios */
 .card {
-    background: white;
+    background: lightcyan;
+    color:black;
+    border: 2px solid deepskyblue;
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     margin: 10px;
@@ -95,7 +112,6 @@ button:hover {
     width: 120px;
     height: 120px;
     object-fit: cover;
-    object-position: center;
     border-radius: 50%;
     display: block;
     margin: 10px auto;
