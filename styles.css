@@ -101,3 +101,32 @@ button:hover {
     margin: 10px auto;
     object-position: center 40%;
 }
+
+
+/* Moodboard styling */
+.moodboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.mood-item {
+    text-align: center;
+    width: 90px;
+}
+
+.moodboard-item {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+.mood-item p {
+    margin-top: 6px;
+    font-size: 12px;
+}
