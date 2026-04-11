@@ -1,6 +1,11 @@
 /* General page styling */
-html{
-    background-color: black;
+html {
+    background-image:
+        url("img/transparent-code.png"),
+        linear-gradient(darkslategray, teal, cornflowerblue);
+    background-repeat: no-repeat, no-repeat;
+    background-size: 2200px auto, cover;
+    background-position: center, center;
 }
 
 body {
@@ -29,10 +34,40 @@ header {
     border-bottom: 3px solid black;
 }
 
+header h1 {
+    color: cyan;
+    font-size: 42px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+    text-shadow:
+        2px 0 black,
+        -2px 0 black,
+        0 1px black,
+        0 -1px black;
+}
+
+header h2 {
+    color: aquamarine;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow:
+        2px 0 black,
+        -2px 0 black,
+        0 1px black,
+        0 -1px black;
+}
+
 /* Styling for team logo image */
 .team-logo {
-    width: 150px; /* Adjust the size as needed */
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
     margin-top: 10px;
+    border: 3px solid deepskyblue;
 }
 
 /* Menu button styling */
@@ -145,4 +180,56 @@ button:hover {
 .mood-item p {
     margin-top: 6px;
     font-size: 12px;
+}
+
+#vision {
+    display: block;
+    max-width: 850px;
+    margin: 40px auto;
+    background: lightcyan;
+    color: black;
+    border: 2px solid deepskyblue;
+    border-radius: 10px;
+    padding: 30px 40px;
+    line-height: 1.6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#vision h3 {
+    color: deepskyblue;
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow:
+        1px 0 black,
+        -1px 0 black,
+        0 1px black,
+        0 -1px black;
+}
+
+#vision p {
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+    text-align: center;
+    font-size: 17px;
+}
+
+#vision ul {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+    padding-left: 20px;
+    font-size: 16px;
+}
+
+#vision li {
+    margin-bottom: 10px;
+}
+
+#vision li strong {
+    color: deepskyblue;
 }
