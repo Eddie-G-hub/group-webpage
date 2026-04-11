@@ -88,3 +88,16 @@ button {
 button:hover {
     background: #0056b3;
 }
+
+/*Profile Pic Styling*/
+/* Profile picture */
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+    object-position: center 40%;
+}
